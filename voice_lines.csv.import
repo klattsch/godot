@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bccpbget3qku1"
+
+[deps]
+
+files=["res://voice_lines.voice.translation", "res://voice_lines.text.translation"]
+
+source_file="res://voice_lines.csv"
+dest_files=["res://voice_lines.voice.translation", "res://voice_lines.text.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,6 @@
+id,voice,text
+guard_halt,b95 r180,HH AO L T . HH UW . G OW Z . DH EH R
+guard_pass,b95 r180,Y UW . M EY . P AE S . T R AE V AH L ER
+shop_welcome,b160 r240,W EH L K AH M . T UW . M AY . SH AA P
+robot_error,b110,EH+20 R ER . EH-20 R ER . EH R ER
+sung_goodnight,,bG2 G UH D . bC3 N AY T . r400 bE3 T R AE V AH L ER
